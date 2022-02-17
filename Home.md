@@ -1,6 +1,6 @@
 # PeerPlace
 
-PeerPlace is an experimental project for managing employees in a fictional company. The PeerPlace relies on a CSV file rather than a database to store existing login details. I chose this option as it was easier to set up and demonstrate the functionality of PeerPlace
+PeerPlace is an experimental project for managing employees in a fictional company. The PeerPlace relies on a CSV file rather than a database to store existing login details. I chose this option as it was easier to set up and demonstrate the functionality of PeerPlace.
 
 # Features
 
